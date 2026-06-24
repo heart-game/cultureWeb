@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>梨园春色 — 中华戏曲文化传播平台</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== Navigation ===== -->
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-icon">🎭</span>
+      <span class="logo-text">梨园春色</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#genres" data-nav="genres">剧种博览</a></li>
+      <li><a href="#history" data-nav="history">历史源流</a></li>
+      <li><a href="#masters" data-nav="masters">名家风采</a></li>
+      <li><a href="#repertoire" data-nav="repertoire">经典剧目</a></li>
+      <li><a href="#experience" data-nav="experience">互动体验</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<header class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-pattern"></div>
+    <div class="hero-mask left"></div>
+    <div class="hero-mask right"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">传承千年 · 生生不息</p>
+    <h1 class="hero-title">
+      <span class="hero-title-line">中华戏曲</span>
+      <span class="hero-title-line accent">文化传播平台</span>
+    </h1>
+    <p class="hero-desc">
+      从商周祭祀乐舞到宋元杂剧，从明清传奇到近现代百花齐放——<br>
+      走进戏曲的世界，聆听千年回响。
+    </p>
+    <div class="hero-actions">
+      <a href="#genres" class="btn btn-primary">探索剧种</a>
+      <a href="#experience" class="btn btn-outline">互动体验</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>向下探索</span>
+    <div class="scroll-indicator"></div>
+  </div>
+</header>
+
+<!-- ===== Genres 剧种博览 ===== -->
+<section class="section genres" id="genres">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-tag">剧种博览</p>
+      <h2 class="section-title">六大剧种，各领风骚</h2>
+      <p class="section-subtitle">中华戏曲源远流长，各剧种以独特声腔、表演体系和地域文化滋养了一方水土与人心。</p>
+    </div>
+    <div class="genres-grid">
+      <article class="genre-card" data-genre="jingju">
+        <div class="genre-card-bg"></div>
+        <div class="genre-card-content">
+          <span class="genre-emoji">🎭</span>
+          <h3>京剧</h3>
+          <p class="genre-subtitle">国粹之光</p>
+          <p class="genre-desc">融合徽剧、汉剧精华，于清乾隆年间成熟。唱念做打，程式严谨，被誉为"国剧"。2006年列入国家级非遗，2010年入选联合国人类非物质文化遗产代表作名录。</p>
+          <div class="genre-tags">
+            <span>西皮二黄</span><span>生旦净丑</span><span>脸谱艺术</span>
+          </div>
+        </div>
+      </article>
+      <article class="genre-card" data-genre="yueju">
+        <div class="genre-card-bg"></div>
+        <div class="genre-card-content">
+          <span class="genre-emoji">🌸</span>
+          <h3>越剧</h3>
+          <p class="genre-subtitle">江南雅韵</p>
+          <p class="genre-desc">发源于浙江嵊州，以抒情柔美见长，唱腔婉转清丽。以才子佳人戏著称，《梁祝》《红楼梦》等风靡大江南北，有"第二国剧"之誉。</p>
+          <div class="genre-tags">
+            <span>尺调腔</span><span>女子越剧</span><span>江南丝竹</span>
+          </div>
+        </div>
+      </article>
+      <article class="genre-card" data-genre="huangmei">
+        <div class="genre-card-bg"></div>
+        <div class="genre-card-content">
+          <span class="genre-emoji">🌿</span>
+          <h3>黄梅戏</h3>
+          <p class="genre-subtitle">山野清风</p>
+          <p class="genre-desc">源于湖北黄梅，发展于安徽安庆。唱腔质朴流畅，如田园清风，以《天仙配》《女驸马》享誉全国，是中国五大戏曲剧种之一。</p>
+          <div class="genre-tags">
+            <span>花腔</span><span>彩腔</span><span>主调</span>
+          </div>
+        </div>
+      </article>
+      <article class="genre-card" data-genre="yuju">
+        <div class="genre-card-bg"></div>
+        <div class="genre-card-content">
+          <span class="genre-emoji">🏛️</span>
+          <h3>豫剧</h3>
+          <p class="genre-subtitle">中原正声</p>
+          <p class="genre-desc">起源于河南，以梆子腔为主，声腔高亢激越、大气磅礴。在全国拥有最广泛的观众群体，代表剧目《花木兰》《穆桂英挂帅》传唱不衰。</p>
+          <div class="genre-tags">
+            <span>梆子腔</span><span>祥符调</span><span>豫东调</span>
+          </div>
+        </div>
+      </article>
+      <article class="genre-card" data-genre="chuanju">
+        <div class="genre-card-bg"></div>
+        <div class="genre-card-content">
+          <span class="genre-emoji">🔥</span>
+          <h3>川剧</h3>
+          <p class="genre-subtitle">巴蜀绝艺</p>
+          <p class="genre-desc">流行于四川、重庆及云贵部分地区，以高腔为主，融合昆腔、胡琴等五大声腔。"变脸""喷火"等绝技惊艳世界，是巴蜀文化的活态瑰宝。</p>
+          <div class="genre-tags">
+            <span>变脸</span><span>喷火</span><span>高腔</span>
+          </div>
+        </div>
+      </article>
+      <article class="genre-card" data-genre="kunqu">
+        <div class="genre-card-bg"></div>
+        <div class="genre-card-content">
+          <span class="genre-emoji">🪷</span>
+          <h3>昆曲</h3>
+          <p class="genre-subtitle">百戏之祖</p>
+          <p class="genre-desc">发源于元末明初苏州昆山，是中国最古老的剧种之一。唱腔清丽悠远，表演细腻优雅，被誉为"百戏之师"。2001年入选联合国首批"人类口述和非物质遗产代表作"。</p>
+          <div class="genre-tags">
+            <span>水磨调</span><span>折子戏</span><span>雅部</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== History 历史源流 ===== -->
+<section class="section history" id="history">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-tag">历史源流</p>
+      <h2 class="section-title">千年戏曲，薪火相传</h2>
+      <p class="section-subtitle">从先秦的原始歌舞到现代舞台艺术，戏曲承载着中华文明的文化记忆。</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-line"></div>
+      <div class="timeline-items">
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-era">先秦 — 汉</span>
+            <h4>巫傩与百戏</h4>
+            <p>原始祭祀乐舞渐次发展为优伶表演，汉代"百戏"集歌舞、杂技、角抵于一体，是戏曲的远祖形态。</p>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-era">唐 — 五代</span>
+            <h4>参军戏与歌舞戏</h4>
+            <p>唐代参军戏以科白为主，歌舞戏《踏摇娘》等已具备角色分工，"梨园"一词正式出现。</p>
+          </div>
+        </div>
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-era">宋 — 元</span>
+            <h4>杂剧与南戏</h4>
+            <p>宋杂剧、金院本趋于成熟；南戏在温州兴起，《张协状元》现存最早完整剧本。元杂剧名家辈出，关汉卿、王实甫等引领一代风骚。</p>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-era">明 — 清</span>
+            <h4>传奇时代</h4>
+            <p>昆曲水磨调风靡南北，汤显祖"临川四梦"光照千古。清代地方戏勃兴，"花雅之争"后京剧崛起，开启中国戏曲新纪元。</p>
+          </div>
+        </div>
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-era">近现代</span>
+            <h4>百花齐放</h4>
+            <p>梅兰芳将京剧推向世界；新中国成立后戏曲改革催生大批精品。21世纪，非遗保护让古老戏曲焕发新生，走进校园、走向世界。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Masters 名家风采 ===== -->
+<section class="section masters" id="masters">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-tag">名家风采</p>
+      <h2 class="section-title">一代宗师，风华绝代</h2>
+      <p class="section-subtitle">他们用一生诠释"台上一分钟，台下十年功"，将中国戏曲推向艺术巅峰。</p>
+    </div>
+    <div class="masters-grid">
+      <div class="master-card">
+        <div class="master-portrait" data-master="meilanfang">
+          <div class="master-avatar">
+            <svg viewBox="0 0 120 120" class="master-silhouette"><circle cx="60" cy="45" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M25 95 Q60 55 95 95" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+        </div>
+        <h4>梅兰芳</h4>
+        <p class="master-role">京剧大师 · 梅派创始人</p>
+        <p class="master-bio">将京剧艺术推向世界的第一人，创立"梅派"，以雍容华贵、中正平和的表演风格享誉海内外，被誉为"伟大的演员，美的化身"。</p>
+      </div>
+      <div class="master-card">
+        <div class="master-portrait" data-master="chenyanqiu">
+          <div class="master-avatar">
+            <svg viewBox="0 0 120 120" class="master-silhouette"><circle cx="60" cy="45" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M25 95 Q60 55 95 95" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+        </div>
+        <h4>程砚秋</h4>
+        <p class="master-role">京剧大师 · 程派创始人</p>
+        <p class="master-bio">以幽咽婉转、若断若续的独特唱腔开创"程派"，塑造了众多命运多舛却坚韧不屈的女性形象，艺术个性极为鲜明。</p>
+      </div>
+      <div class="master-card">
+        <div class="master-portrait" data-master="yuanxuefen">
+          <div class="master-avatar">
+            <svg viewBox="0 0 120 120" class="master-silhouette"><circle cx="60" cy="45" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M25 95 Q60 55 95 95" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+        </div>
+        <h4>袁雪芬</h4>
+        <p class="master-role">越剧大师 · 袁派创始人</p>
+        <p class="master-bio">越剧改革的旗帜性人物，创立"袁派"唱腔，倡导新越剧运动，主演《祥林嫂》等经典，将越剧从草台班社带入现代剧场艺术殿堂。</p>
+      </div>
+      <div class="master-card">
+        <div class="master-portrait" data-master="changxiangyu">
+          <div class="master-avatar">
+            <svg viewBox="0 0 120 120" class="master-silhouette"><circle cx="60" cy="45" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M25 95 Q60 55 95 95" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+        </div>
+        <h4>常香玉</h4>
+        <p class="master-role">豫剧大师 · 常派创始人</p>
+        <p class="master-bio">豫剧"常派"创始人，以"红、白、花"唱腔体系和充沛的情感张力著称。一生义演百余场，被誉为"人民艺术家"，一句"戏比天大"传为艺坛佳话。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Repertoire 经典剧目 ===== -->
+<section class="section repertoire" id="repertoire">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-tag">经典剧目</p>
+      <h2 class="section-title">传世经典，历久弥新</h2>
+      <p class="section-subtitle">每一出戏都是中华文化的浓缩，历经百年打磨，至今仍令人心驰神往。</p>
+    </div>
+    <div class="repertoire-tabs">
+      <button class="rep-tab active" data-tab="all">全部</button>
+      <button class="rep-tab" data-tab="jingju">京剧</button>
+      <button class="rep-tab" data-tab="yueju">越剧</button>
+      <button class="rep-tab" data-tab="huangmei">黄梅戏</button>
+      <button class="rep-tab" data-tab="yuju">豫剧</button>
+      <button class="rep-tab" data-tab="kunqu">昆曲</button>
+    </div>
+    <div class="repertoire-grid">
+      <div class="rep-item" data-cat="jingju">
+        <div class="rep-inner">
+          <span class="rep-cat">京剧</span>
+          <h4>霸王别姬</h4>
+          <p>梅派经典，项羽与虞姬的千古绝唱，"劝君王饮酒听虞歌"一曲令人断肠。</p>
+        </div>
+      </div>
+      <div class="rep-item" data-cat="jingju">
+        <div class="rep-inner">
+          <span class="rep-cat">京剧</span>
+          <h4>贵妃醉酒</h4>
+          <p>梅兰芳代表作，以"卧鱼""嗅花"等身段将杨贵妃的醉态之美演绎到极致。</p>
+        </div>
+      </div>
+      <div class="rep-item" data-cat="yueju">
+        <div class="rep-inner">
+          <span class="rep-cat">越剧</span>
+          <h4>梁山伯与祝英台</h4>
+          <p>越剧巅峰之作，"楼台会""化蝶"感动无数观众，是中国式的浪漫主义绝唱。</p>
+        </div>
+      </div>
+      <div class="rep-item" data-cat="yueju">
+        <div class="rep-inner">
+          <span class="rep-cat">越剧</span>
+          <h4>红楼梦</h4>
+          <p>徐玉兰、王文娟演绎的宝黛爱情，"天上掉下个林妹妹"成家喻户晓的名句。</p>
+        </div>
+      </div>
+      <div class="rep-item" data-cat="huangmei">
+        <div class="rep-inner">
+          <span class="rep-cat">黄梅戏</span>
+          <h4>天仙配</h4>
+          <p>"树上的鸟儿成双对"传唱大江南北，七仙女与董永的爱情故事纯美动人。</p>
+        </div>
+      </div>
+      <div class="rep-item" data-cat="huangmei">
+        <div class="rep-inner">
+          <span class="rep-cat">黄梅戏</span>
+          <h4>女驸马</h4>
+          <p>冯素珍女扮男装中状元，"为救李郎离家园"的传奇故事充满智慧与勇气。</p>
+        </div>
+      </div>
+      <div class="rep-item" data-cat="yuju">
+        <div class="rep-inner">
+          <span class="rep-cat">豫剧</span>
+          <h4>花木兰</h4>
+          <p>常香玉代表剧目，"刘大哥讲话理太偏"广为流传，巾帼英雄气概感人肺腑。</p>
+        </div>
+      </div>
+      <div class="rep-item" data-cat="kunqu">
+        <div class="rep-inner">
+          <span class="rep-cat">昆曲</span>
+          <h4>牡丹亭</h4>
+          <p>汤显祖"临川四梦"之首，"原来姹紫嫣红开遍"道尽青春与生命的深沉感悟。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Features 传播特色 ===== -->
+<section class="section features" id="features">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-tag">传播特色</p>
+      <h2 class="section-title">让戏曲走进生活</h2>
+      <p class="section-subtitle">用现代方式传承古老艺术，让人人都能亲近戏曲之美。</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">📖</div>
+        <h4>知识图谱</h4>
+        <p>剧种、行当、脸谱、乐器、流派——系统梳理戏曲知识体系，一目了然。</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🎬</div>
+        <h4>经典赏析</h4>
+        <p>精选名家演出片段，配以专业解说，让你足不出户感受剧场魅力。</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🏛️</div>
+        <h4>剧团导航</h4>
+        <p>汇集全国专业剧团信息与近期演出排期，一键发现身边的戏曲演出。</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🎨</div>
+        <h4>脸谱工坊</h4>
+        <p>在线体验脸谱绘制，了解色彩与纹样背后的文化密码。</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🎤</div>
+        <h4>唱腔学堂</h4>
+        <p>入门级唱腔教学，跟着大师学一段，感受国粹音韵之美。</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🌐</div>
+        <h4>社区交流</h4>
+        <p>戏曲爱好者聚集地，分享心得、交流票友信息、组织线下活动。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Experience 互动体验 ===== -->
+<section class="section experience" id="experience">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-tag">互动体验</p>
+      <h2 class="section-title">脸谱变变变</h2>
+      <p class="section-subtitle">点击下方脸谱，感受川剧变脸的神奇魅力——不同颜色代表不同性格与命运。</p>
+    </div>
+    <div class="mask-interactive">
+      <div class="mask-stage" id="maskStage">
+        <div class="mask-canvas" id="maskCanvas">
+          <div class="mask-face" id="maskFace">
+            <div class="mask-eye left"></div>
+            <div class="mask-eye right"></div>
+            <div class="mask-mouth"></div>
+          </div>
+        </div>
+        <div class="mask-info" id="maskInfo">
+          <h4 id="maskName">红色脸谱</h4>
+          <p id="maskDesc">象征忠勇耿直，如关羽、姜维。红色代表赤胆忠心、血气方刚。</p>
+        </div>
+      </div>
+      <div class="mask-palette">
+        <button class="mask-swatch active" data-color="red" data-name="红色脸谱" data-desc="象征忠勇耿直，如关羽、姜维。红色代表赤胆忠心、血气方刚。">
+          <span class="swatch-color" style="background:#C41E3A"></span>
+          <span class="swatch-label">忠勇红</span>
+        </button>
+        <button class="mask-swatch" data-color="black" data-name="黑色脸谱" data-desc="象征刚正不阿，如包拯、张飞。黑色代表铁面无私、粗犷豪爽。">
+          <span class="swatch-color" style="background:#2C2C2C"></span>
+          <span class="swatch-label">刚正黑</span>
+        </button>
+        <button class="mask-swatch" data-color="white" data-name="白色脸谱" data-desc="象征奸诈多疑，如曹操、严嵩。白色代表阴险狡诈、居心叵测。">
+          <span class="swatch-color" style="background:#F0EDE5"></span>
+          <span class="swatch-label">奸诈白</span>
+        </button>
+        <button class="mask-swatch" data-color="blue" data-name="蓝色脸谱" data-desc="象征刚强骁勇，如窦尔敦、单雄信。蓝色代表桀骜不驯、勇猛过人。">
+          <span class="swatch-color" style="background:#3B5998"></span>
+          <span class="swatch-label">骁勇蓝</span>
+        </button>
+        <button class="mask-swatch" data-color="gold" data-name="金色脸谱" data-desc="象征神佛仙怪，如二郎神、如来佛。金色代表神圣庄严、超凡脱俗。">
+          <span class="swatch-color" style="background:#C9A96E"></span>
+          <span class="swatch-label">神佛金</span>
+        </button>
+        <button class="mask-swatch" data-color="green" data-name="绿色脸谱" data-desc="象征顽强暴躁，如程咬金、青面虎。绿色代表草莽英雄、勇猛急躁。">
+          <span class="swatch-color" style="background:#4A7C59"></span>
+          <span class="swatch-label">草莽绿</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="section cta" id="cta">
+  <div class="cta-inner">
+    <div class="cta-content">
+      <h2>加入戏曲文化传播行动</h2>
+      <p>订阅我们的文化简报，获取最新演出资讯、深度解析和独家内容。</p>
+      <form class="cta-form" id="subscribeForm">
+        <input type="email" placeholder="输入你的邮箱地址" required>
+        <button type="submit" class="btn btn-primary">立即订阅</button>
+      </form>
+      <p class="cta-note">每周一期，可随时退订。我们尊重你的隐私。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#hero" class="footer-logo">
+        <span class="logo-icon">🎭</span>
+        <span class="logo-text">梨园春色</span>
+      </a>
+      <p class="footer-tagline">传承戏曲文化，弘扬中华美学。</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#genres">剧种博览</a></li>
+          <li><a href="#history">历史源流</a></li>
+          <li><a href="#masters">名家风采</a></li>
+          <li><a href="#repertoire">经典剧目</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#">知识图谱</a></li>
+          <li><a href="#">剧团导航</a></li>
+          <li><a href="#">脸谱工坊</a></li>
+          <li><a href="#">唱腔学堂</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#">关于我们</a></li>
+          <li><a href="#">联系我们</a></li>
+          <li><a href="#">加入社区</a></li>
+          <li><a href="#">隐私政策</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 梨园春色 · 中华戏曲文化传播平台</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
